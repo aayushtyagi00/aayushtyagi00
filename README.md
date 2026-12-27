@@ -54,6 +54,8 @@ I’m a B.Tech computer science student from Uttar Pradesh, India, studying AI a
   - [Memory AI](https://github.com/aayushtyagi00/memory-ai)
   - [ResQRoute](https://github.com/aayushtyagi00/resqroute-emergency-escape-planner)
   - [Campus Bite](https://github.com/aayushtyagi00/Campusbite)
+  - [AAYUSHVERSE (3D Game Portfolio)](https://github.com/aayushtyagi00/aayushverse)
+  - [Spice Tree Restaurant](https://github.com/aayushtyagi00/spice-tree)
   - [Aurel Hotels](https://github.com/aayushtyagi00/Aurel-Hotels-project)
 
 </details>
