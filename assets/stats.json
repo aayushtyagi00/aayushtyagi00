@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "public_repositories": 10,
   "stars_own_repos": 9,
   "contributions_calendar_window": 113,
-  "current_streak": 1,
+  "current_streak": 0,
   "longest_streak_calendar_window": 5,
-  "window_start": "2025-12-21",
-  "window_end": "2026-12-26",
+  "window_start": "2025-12-28",
+  "window_end": "2026-12-27",
   "language_bytes": {
     "TypeScript": 2593520,
     "CSS": 84243,
